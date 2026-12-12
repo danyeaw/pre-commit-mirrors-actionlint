@@ -1,0 +1,8 @@
+# This file is managed by Copier; DO NOT EDIT OR REMOVE.
+_commit: v0.2.0-4-g481f171
+_src_path: .
+conda_package: actionlint
+description: This hook runs actionlint.
+entry: actionlint
+tool: actionlint
+url: https://github.com/rhysd/actionlint

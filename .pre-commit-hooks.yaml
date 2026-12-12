@@ -1,0 +1,5 @@
+- id: actionlint-conda
+  name: actionlint-conda
+  description: 'This hook runs actionlint.'
+  entry: actionlint
+  language: conda
